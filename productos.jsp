@@ -8,6 +8,7 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
         <link rel="stylesheet" href="estilo.css">
+        <script type="module" src="js/model-viewer.min.js"></script>
     </head>
 <body>
     <header>
@@ -31,6 +32,50 @@
                         <h3>Los mas solicitados</h3>
                         <p>Los titulos favoritos de nuestros clientes.</p>
                     </article>
+                </div>
+            </section>
+            <section>
+                <div class="estante">
+                    <div class="tomo">
+                        <model-viewer class="visor" src="modelos/absolute_batman_tomo.glb"
+                            alt="Tomo 3D de Absolute Batman"
+                            orientation="0deg -90deg 0deg"
+                            camera-orbit="-30deg 80deg 85%"
+                            camera-controls auto-rotate auto-rotate-delay="1500" rotation-per-second="25deg"
+                            disable-zoom disable-pan interaction-prompt="none"
+                            shadow-intensity="1" exposure="1.1">
+                        </model-viewer>
+                    </div>
+                    <div class="tomo">
+                        <model-viewer class="visor" src="modelos/superman_absoluto_tomo.glb"
+                            alt="Tomo 3D de Superman Absoluto"
+                            orientation="0deg -90deg 0deg"
+                            camera-orbit="-30deg 80deg 85%"
+                            camera-controls auto-rotate auto-rotate-delay="1500" rotation-per-second="25deg"
+                            disable-zoom disable-pan interaction-prompt="none"
+                            shadow-intensity="1" exposure="1.1">
+                        </model-viewer>
+                    </div>
+                    <div class="tomo">
+                        <model-viewer class="visor" src="modelos/wonder_woman_absoluta_tomo.glb"
+                            alt="Tomo 3D de Absolute Wonder Woman"
+                            orientation="0deg -90deg 0deg"
+                            camera-orbit="-30deg 80deg 85%"
+                            camera-controls auto-rotate auto-rotate-delay="1500" rotation-per-second="25deg"
+                            disable-zoom disable-pan interaction-prompt="none"
+                            shadow-intensity="1" exposure="1.1">
+                        </model-viewer>
+                    </div>
+                    <div class="tomo">
+                        <model-viewer class="visor" src="modelos/martian_manhunter_absoluto_tomo.glb"
+                            alt="Tomo 3D de Absolute Martian Manhunter"
+                            orientation="0deg -90deg 0deg"
+                            camera-orbit="-30deg 80deg 85%"
+                            camera-controls auto-rotate auto-rotate-delay="1500" rotation-per-second="25deg"
+                            disable-zoom disable-pan interaction-prompt="none"
+                            shadow-intensity="1" exposure="1.1">
+                        </model-viewer>
+                    </div>
                 </div>
             </section>
             <section>

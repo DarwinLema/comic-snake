@@ -52,6 +52,24 @@
             </section>
             <section>
                 <h2>Ubicacion de nuestro local</h2>
+                <div class="mapa">
+                    <iframe
+                        src="https://www.google.com/maps?q=Quito,+Ecuador&output=embed"
+                        title="Ubicacion del local en Google Maps"
+                        width="600" height="380"
+                        style="border:0;"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="lugares">
+                    <button type="button" class="lugar" data-q="Benchtime Bakery & Cafe, Av. Republica de El Salvador, Quito, Ecuador"><strong>Benchtime Bakery &amp; Cafe</strong><span>Panaderia</span></button>
+                    <button type="button" class="lugar" data-q="Dos Dos Dos Pizzeria, Pontevedra y Francisco Salazar, Quito, Ecuador"><strong>Dos Dos Dos Pizzeria</strong><span>Pizza</span></button>
+                    <button type="button" class="lugar" data-q="Queso Te Sirva De Experiencia, Av. Isabel la Catolica, Quito, Ecuador"><strong>Queso Te Sirva De Experiencia</strong><span>Restaurante</span></button>
+                    <button type="button" class="lugar" data-q="Republica del Cacao, Av. Republica de El Salvador N34-349, Quito, Ecuador"><strong>Republica del Cacao</strong><span>Cafeteria</span></button>
+                    <button type="button" class="lugar" data-q="Avila food, Quito, Ecuador"><strong>Avila food</strong><span>Restaurante</span></button>
+                </div>
             </section>
         </main>
         <aside>
@@ -62,5 +80,17 @@
     <footer>
         <p>&copy; 2026 [DARWIN LEMA]</p>
     </footer>
+    <script>
+        // Al hacer clic en un lugar, el mapa se mueve a ese sitio
+        var mapa = document.querySelector('.mapa iframe');
+        var botones = document.querySelectorAll('.lugar');
+        for (var i = 0; i < botones.length; i++) {
+            botones[i].addEventListener('click', function () {
+                mapa.src = 'https://www.google.com/maps?q=' + encodeURIComponent(this.getAttribute('data-q')) + '&output=embed';
+                for (var j = 0; j < botones.length; j++) botones[j].classList.remove('activo');
+                this.classList.add('activo');
+            });
+        }
+    </script>
 </body>
 </html>
