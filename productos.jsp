@@ -94,7 +94,7 @@
             </section>
         </main>
         <aside>
-            <a href="https://www.linkedin.com/in/DarwinLema/"><img src="imagenes/linkedin-logo.svg" alt="" width="24" height="24">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/darwinLema/" target="_blank"><img src="imagenes/linkedin-logo.svg" alt="" width="24" height="24">LinkedIn</a>
             <a href="https://github.com/DarwinLema"><img src="imagenes/github-logo.svg" alt="" width="24" height="24">GitHub</a>
         </aside>
     </div>

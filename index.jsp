@@ -11,7 +11,7 @@
     </head>
 <body>
     <header>
-        <img class="logo" src="imagenes/Emblema-SNAKE-CómicsManga.png" alt="Logo de Comic Snake">
+        <img class="logo" src="imagenes/Emblema-SNAKE-ComicsManga.png" alt="Logo de Comic Snake">
         <h1>C-O-M-I-C---S-N-A-K-E</h1>
     </header>
     <nav>
@@ -73,7 +73,7 @@
             </section>
         </main>
         <aside>
-            <a href="https://www.linkedin.com/in/DarwinLema/"><img src="imagenes/linkedin-logo.svg" alt="" width="24" height="24">LinkedIn</a>
+            <a href="https://www.linkedin.com/in/darwinLema/" target="_blank"><img src="imagenes/linkedin-logo.svg" alt="" width="24" height="24">LinkedIn</a>
             <a href="https://github.com/DarwinLema"><img src="imagenes/github-logo.svg" alt="" width="24" height="24">GitHub</a>
         </aside>
     </div>
