@@ -30,9 +30,16 @@
             <section>
                 <h2>Servicios ofertados</h2>
                 <article>
+                    <!-- creamos una article que contendra el modelo 3D bailando y te agregamos un encabezado -->
                     <h3>Hola, soy la mascota de Comic Snake</h3>
-                    <model-viewer class="visor-servicio"
-                        src="3d/animation/Ryuuko_bailando_arreglado.glb"
+                    <!-- Esta etiqueta permite visualizar modelos 3D directamente en una pagina web -->
+                     <!-- src, indica donde esta almacenado el modelo 3D -->
+                      <!-- camara-controls, permite al usuario girar y observar el modelo desde diferentes angulos -->
+                    <!-- touch-action, permite el desplazamiento vertical de la pagina en pantallas tactiles. -->
+                     <!-- ar, habilita la posibilidad de visualizar el modelo mediante realidad aumentada -->
+                      <!-- scale, reduce la escala del modelo -->
+                      <model-viewer class="visor-servicio"
+                        src="3d/animation/Ryuuko_bailando_arreglado.glb" 
                         alt="Mascota 3D animada de Comic Snake"
                         camera-controls touch-action="pan-y" autoplay
                         ar ar-modes="webxr scene-viewer"
@@ -45,6 +52,7 @@
             <section>
                 <h2>Experiencia QR</h2>
                 <article class="centrado">
+                    <!-- Se guarda el codigo QR del proyecto hecho en webAR -->
                     <img class="qr" src="imagenes/codigoQR.png" alt="Codigo QR">
                     <p>Escaneameeee!!!!!</p>
                 </article>
