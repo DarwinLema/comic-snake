@@ -182,6 +182,7 @@ article p {
 /*Pagina de productos: tomos en 3D*/
 
 .estante {
+    /* estante se encarga de agrupar los productos en la misma lugar*/
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -190,16 +191,20 @@ article p {
 }
 
 .tomo {
+    /* tomo se encarga de acomodar cada producto .glb para que no colicionen entre ellos */
     width: 155px;
     text-align: center;
 }
 
 /* Visor de cada modelo .glb (etiqueta model-viewer) */
 .visor {
+    /* en display indicamos que los elementos se muestre en bloque uno tras otro */
     display: block;
+    /* ajusta el ancho y el alto del producto 3D */
     width: 155px;
     height: 235px;
     margin: 0 auto;
+    /* se quita los fondos para que el modelo .glb se vean bien */
     --poster-color: transparent;
     background: transparent;
 }
